@@ -13,7 +13,7 @@
   "focus"    : [
                  "Clean Architecture",
                  "System Design",
-                 "Performance Optimization"
+                 "Performance Optimization",
                ]
 }
 ```
